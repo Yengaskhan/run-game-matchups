@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:46Z",
+ "generated_at": "2026-12-16T04:39Z",
  "model": {
   "k_games": 3,
   "w_sr": 0.51,
@@ -95,72 +95,72 @@
  },
  "test": {
   "label": "2026 (not used to fit)",
-  "n": 250,
-  "rho": 0.105,
-  "rho_old": 0.058,
-  "n_old": 250,
+  "n": 275,
+  "rho": 0.1,
+  "rho_old": 0.03,
+  "n_old": 275,
   "bands": [
    {
     "key": "big_edge",
     "label": "Big edge",
-    "n": 63,
-    "actual": 0.0032,
-    "pred": 0.1142
+    "n": 68,
+    "actual": 0.0073,
+    "pred": 0.1129
    },
    {
     "key": "small_edge",
     "label": "Small edge",
-    "n": 33,
-    "actual": -0.023,
-    "pred": 0.0405
+    "n": 36,
+    "actual": -0.0549,
+    "pred": 0.0397
    },
    {
     "key": "neutral",
     "label": "Neutral",
-    "n": 44,
-    "actual": 0.1486,
-    "pred": 0.0015
+    "n": 46,
+    "actual": 0.1524,
+    "pred": 0.0022
    },
    {
     "key": "small_disadvantage",
     "label": "Small disadvantage",
-    "n": 42,
-    "actual": -0.0774,
-    "pred": -0.0373
+    "n": 49,
+    "actual": -0.049,
+    "pred": -0.0374
    },
    {
     "key": "big_disadvantage",
     "label": "Big disadvantage",
-    "n": 68,
-    "actual": -0.0172,
-    "pred": -0.1201
+    "n": 76,
+    "actual": -0.0257,
+    "pred": -0.1213
    }
   ],
   "fifths": [
    {
-    "n": 50,
-    "actual": -0.0969,
-    "pred": -0.1393
+    "n": 55,
+    "actual": -0.0795,
+    "pred": -0.1417
    },
    {
-    "n": 50,
-    "actual": 0.0322,
-    "pred": -0.0507
+    "n": 55,
+    "actual": 0.0312,
+    "pred": -0.0524
    },
    {
-    "n": 50,
-    "actual": 0.0857,
-    "pred": -0.0051
+    "n": 55,
+    "actual": 0.0446,
+    "pred": -0.0073
    },
    {
-    "n": 50,
-    "actual": 0.0008,
-    "pred": 0.0465
+    "n": 55,
+    "actual": 0.0145,
+    "pred": 0.0443
    },
    {
-    "n": 50,
-    "actual": 0.0094,
-    "pred": 0.1259
+    "n": 55,
+    "actual": 0.0108,
+    "pred": 0.1235
    }
   ]
  },
@@ -376,72 +376,72 @@
    ]
   },
   "2026": {
-   "n": 250,
-   "rho": 0.105,
-   "rho_old": 0.058,
-   "n_old": 250,
+   "n": 275,
+   "rho": 0.1,
+   "rho_old": 0.03,
+   "n_old": 275,
    "bands": [
     {
      "key": "big_edge",
      "label": "Big edge",
-     "n": 63,
-     "actual": 0.0032,
-     "pred": 0.1142
+     "n": 68,
+     "actual": 0.0073,
+     "pred": 0.1129
     },
     {
      "key": "small_edge",
      "label": "Small edge",
-     "n": 33,
-     "actual": -0.023,
-     "pred": 0.0405
+     "n": 36,
+     "actual": -0.0549,
+     "pred": 0.0397
     },
     {
      "key": "neutral",
      "label": "Neutral",
-     "n": 44,
-     "actual": 0.1486,
-     "pred": 0.0015
+     "n": 46,
+     "actual": 0.1524,
+     "pred": 0.0022
     },
     {
      "key": "small_disadvantage",
      "label": "Small disadvantage",
-     "n": 42,
-     "actual": -0.0774,
-     "pred": -0.0373
+     "n": 49,
+     "actual": -0.049,
+     "pred": -0.0374
     },
     {
      "key": "big_disadvantage",
      "label": "Big disadvantage",
-     "n": 68,
-     "actual": -0.0172,
-     "pred": -0.1201
+     "n": 76,
+     "actual": -0.0257,
+     "pred": -0.1213
     }
    ],
    "fifths": [
     {
-     "n": 50,
-     "actual": -0.0969,
-     "pred": -0.1393
+     "n": 55,
+     "actual": -0.0795,
+     "pred": -0.1417
     },
     {
-     "n": 50,
-     "actual": 0.0322,
-     "pred": -0.0507
+     "n": 55,
+     "actual": 0.0312,
+     "pred": -0.0524
     },
     {
-     "n": 50,
-     "actual": 0.0857,
-     "pred": -0.0051
+     "n": 55,
+     "actual": 0.0446,
+     "pred": -0.0073
     },
     {
-     "n": 50,
-     "actual": 0.0008,
-     "pred": 0.0465
+     "n": 55,
+     "actual": 0.0145,
+     "pred": 0.0443
     },
     {
-     "n": 50,
-     "actual": 0.0094,
-     "pred": 0.1259
+     "n": 55,
+     "actual": 0.0108,
+     "pred": 0.1235
     }
    ]
   }
