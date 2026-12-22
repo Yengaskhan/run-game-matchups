@@ -105,6 +105,14 @@
    "last_gameday": "2026-12-21",
    "path": "data/2026/week-15.json",
    "data_as_of": "2026-12-14"
+  },
+  {
+   "week": 16,
+   "games": 16,
+   "first_gameday": "2026-12-24",
+   "last_gameday": "2026-12-28",
+   "path": "data/2026/week-16.json",
+   "data_as_of": "2026-12-21"
   }
  ]
 }
